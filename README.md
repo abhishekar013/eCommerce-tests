@@ -21,12 +21,12 @@ This project aims to ensure the reliability and functionality of the [E-commerce
 - **Integration testing:** Validate the seamless interaction between different components of your system to ensure smooth data flow and functionality across interconnected modules.
 
 - **Scenario Coverage:** Cover various user journeys, including login to account, fund transfers, and balance verification.
-
+ 
 - **Continuous Integration:** Integrate the testing suite into the continuous integration pipeline for quick feedback. GitHub Action you can see here
-  https://github.com/DominikCLK/eCommerce-tests/actions
+  https://github.com/DominikCLK/eCommerce-tests/actions 
 
 <p align="center">
-  <a href="#">
+  <a href="#"> 
     <img src="https://github.com/DominikCLK/eCommerce-tests/assets/75272795/63face02-d380-4fda-a419-efce56d9b5d6" /> 
   </a>
 </p>
