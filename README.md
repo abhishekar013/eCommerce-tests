@@ -41,7 +41,7 @@ This project aims to ensure the reliability and functionality of the [E-commerce
 - **`Postman:`** Simplify API development and testing with a comprehensive platform for building, testing, and documenting APIs. Postman enables developers to create requests, organize collections, and automate testing workflows, facilitating collaboration and ensuring API reliability and functionality.
 - **`Continuous Integration (CI/GitHub Actions):`** Automate testing on code changes for a continuous feedback loop. GitHub Action you can see here
   https://github.com/DominikCLK/eCommerce-tests/actions
-
+ 
  <p align="center">
   <a href="#">
     <img src="https://simpleskill.icons.workers.dev/svg?i=visualstudiocode,node.js,eslint,prettier,playwright,typescript,postman,githubactions,git,github" />
