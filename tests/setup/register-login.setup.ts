@@ -5,7 +5,7 @@ import { RegisterUserModel } from '@_src/models/user.model';
 
 setup.describe('Register, login to app and save session', () => {
   let registerUserData: RegisterUserModel;
-
+ 
   setup.beforeEach(async ({ registerPage }) => {
     registerUserData = prepareUserDataForUi();
     await registerPage.goto();
