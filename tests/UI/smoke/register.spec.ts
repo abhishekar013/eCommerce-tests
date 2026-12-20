@@ -1,6 +1,6 @@
 import { prepareUserDataForUi } from '@_src/factories/user.factory';
 import { expect, test } from '@_src/fixtures/merge.fixture';
-
+ 
 test.describe.configure({ mode: 'parallel' });
 test.describe('Verify register @smoke-ui', () => {
   test.beforeEach(async ({ registerPage }) => {
