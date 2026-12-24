@@ -42,7 +42,7 @@ This project aims to ensure the reliability and functionality of the [E-commerce
 - **`Continuous Integration (CI/GitHub Actions):`** Automate testing on code changes for a continuous feedback loop. GitHub Action you can see here
   https://github.com/DominikCLK/eCommerce-tests/actions
  
- <p align="center">
+ <p align="center"> 
   <a href="#">
     <img src="https://simpleskill.icons.workers.dev/svg?i=visualstudiocode,node.js,eslint,prettier,playwright,typescript,postman,githubactions,git,github" />
   </a>
