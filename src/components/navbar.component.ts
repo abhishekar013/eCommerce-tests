@@ -1,5 +1,5 @@
 import { Locator, Page } from '@playwright/test';
-
+ 
 export class NavbarComponent {
   getNavbarTab(navbarTab: string): Locator {
     return this.page.locator(`[data-test="nav-${navbarTab}"]`);
